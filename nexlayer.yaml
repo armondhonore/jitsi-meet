@@ -1,0 +1,17 @@
+application:
+  name: jitsi-meet
+  pods:
+  - name: web
+    image: jitsi/web:stable-9111
+    path: /
+    servicePorts:
+    - 80
+    vars:
+      PUBLIC_URL: "https://relaxed-weasel-jitsi-meet.cloud.nexlayer.ai"
+      XMPP_SERVER: "prosody.pod"
+      XMPP_BOSH_URL_BASE: "http://prosody.pod:5280"
+      XMPP_AUTH_DOMAIN: "auth.meet.jitsi"
+      XMPP_DOMAIN: "meet.jitsi"
+      XMPP_MUC_DOMAIN: "muc.meet.jitsi"
+      JICOFO_AUTH_USER: "focus"
+      TZ: "UTC"
