@@ -2,7 +2,7 @@ application:
   name: jitsi-meet
   pods:
   - name: web
-    image: jitsi/web:stable-9111
+    image: mirror.gcr.io/jitsi/web:stable-9111
     path: /
     servicePorts:
     - 80
